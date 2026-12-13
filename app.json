@@ -6,17 +6,18 @@
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
     "ios": {
       "supportsTablet": true
     },
+    "android": {
       "package": "com.vi09ct74or.myapp"
     },
+    "web": {},
     "extra": {
       "router": {},
       "eas": {
         "projectId": "edddecb3-1d6c-4b56-abe1-b3fb11d941fa"
       }
     }
+  }
+}
