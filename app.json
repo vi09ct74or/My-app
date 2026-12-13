@@ -19,8 +19,12 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+      "web": {
+    "favicon": "./assets/images/favicon.png"
+  },
+  "extra": {
+    "eas": {
+      "projectId": "33d431d3-6898-416f-b235-9db9543e2474"
     }
   }
-}
+  },
