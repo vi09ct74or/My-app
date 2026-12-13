@@ -1,30 +1,35 @@
 {
   "expo": {
     "name": "vinkeb",
-    "slug": "snack-7770d317-27ce-46d9-8837-66c056c92da4",
+    "slug": "snack-8f6x4gty4k",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
     "ios": {
-      "bundleIdentifier": "com.vi09ct74or.myapp",
       "supportsTablet": true
     },
     "android": {
-      "package": "com.vi09ct74or.myapp",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.vi09ct74or.myapp"
     },
-      "web": {
-    "favicon": "./assets/images/favicon.png"
-  },
-  "extra": {
-    "router": {},
-    "eas": {
-      "projectId": "edddecb3-1d6c-4b56-abe1-b3fb11d941fa"
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "edddecb3-1d6c-4b56-abe1-b3fb11d941fa"
+      }
     }
   }
+}
