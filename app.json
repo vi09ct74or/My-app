@@ -1,7 +1,12 @@
 {
   "expo": {
     "name": "vinkeb-",
-    "slug": "snack-7770d317-27ce-46d9-8837-66c056c92da4",
+    "slug": "snack-7770d317-27ce-46d9-8837-66c056c92da4",    "android": {
+      "package": "com.vi09ct74or.myapp"
+    },
+    "ios": {
+      "bundleIdentifier": "com.vi09ct74or.myapp"
+    },
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
