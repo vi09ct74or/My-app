@@ -12,10 +12,13 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
+          "ios": {
+      "bundleIdentifier": "com.vi09ct74or.myapp",
       "supportsTablet": true
     },
-    "android": {
-      "adaptiveIcon": {
+      "android": {
+    "package": "com.vi09ct74or.myapp",
+    "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
